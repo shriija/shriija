@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shrija Gangapuram
 
-### 🚀 3rd Year CSE Student | Design-Driven Developer | Creative Technologist
+### 🚀 4th Year CSE Student | Design-Driven Developer | Creative Technologist
 
 I'm a Computer Science student who loves **technical logic** almost as much as **pixel perfection**. I spend my time bridging the gap between a Figma file and a Functional codebase-and occasionally wrestling with LeetCode.
 
